@@ -1,0 +1,8 @@
+streamlit
+pandas
+pydantic
+plotly
+pdfplumber
+requests
+fpdf2
+pytest
